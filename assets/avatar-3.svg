@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Avatar">
+  <defs>
+    <linearGradient id="gc" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#6ed0ff"/>
+      <stop offset="100%" stop-color="#b889ff"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="32" fill="#121826" stroke="url(#gc)"/>
+  <circle cx="128" cy="92" r="44" fill="#1a2132" stroke="#2a3752"/>
+  <rect x="54" y="154" width="148" height="70" rx="24" fill="#1a2132" stroke="#2a3752"/>
+  <circle cx="108" cy="90" r="7" fill="#6ed0ff"/>
+  <circle cx="148" cy="90" r="7" fill="#6ed0ff"/>
+  <rect x="104" y="116" width="48" height="8" rx="4" fill="#b889ff"/>
+</svg>
+
+
